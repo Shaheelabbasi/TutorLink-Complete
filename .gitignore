@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# dotenv files
+*.env
+
+# Frontend build
+frontend/dist/
+
+# Backend build (if any)
+backend/dist/
+backend/public/
+
+# Docker
+*.local
+.dockerignore
+
+# OS-specific
+.DS_Store
+Thumbs.db
